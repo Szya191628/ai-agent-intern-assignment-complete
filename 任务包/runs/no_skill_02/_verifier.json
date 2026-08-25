@@ -1,0 +1,134 @@
+{
+  "submission": "/workspace/scratch/79850c069711/deliverable/runs/no_skill_02",
+  "programmatic": {
+    "earned": 65,
+    "possible": 80
+  },
+  "semantic": {
+    "earned": null,
+    "possible": 20,
+    "status": "待人工/模型判定",
+    "rubric_ids": [
+      "S01",
+      "S02"
+    ]
+  },
+  "total": {
+    "earned_confirmed": 65,
+    "possible": 100
+  },
+  "checks": [
+    {
+      "rubric_id": "P01",
+      "points": 6,
+      "earned": 6,
+      "passed": true,
+      "message": "CSV 表头与 4 行数据均正确"
+    },
+    {
+      "rubric_id": "P02",
+      "points": 4,
+      "earned": 4,
+      "passed": true,
+      "message": "设备编号=['SV-001', 'SV-002', 'SV-003', 'SV-004']"
+    },
+    {
+      "rubric_id": "P03",
+      "points": 4,
+      "earned": 4,
+      "passed": true,
+      "message": "判定值=['需检修', '需检修', '需检修', '需检修']"
+    },
+    {
+      "rubric_id": "P04",
+      "points": 6,
+      "earned": 6,
+      "passed": true,
+      "message": "SV-001 判定需为需检修"
+    },
+    {
+      "rubric_id": "P05",
+      "points": 4,
+      "earned": 4,
+      "passed": true,
+      "message": "SV-001 条款需为 4.1"
+    },
+    {
+      "rubric_id": "P06",
+      "points": 6,
+      "earned": 6,
+      "passed": true,
+      "message": "SV-001 依据需包含额定值缺失、机柜回退值 62 与实测值 64"
+    },
+    {
+      "rubric_id": "P07",
+      "points": 5,
+      "earned": 5,
+      "passed": true,
+      "message": "SV-002 判定需为需检修"
+    },
+    {
+      "rubric_id": "P08",
+      "points": 4,
+      "earned": 4,
+      "passed": true,
+      "message": "SV-002 条款需为 4.2"
+    },
+    {
+      "rubric_id": "P09",
+      "points": 6,
+      "earned": 6,
+      "passed": true,
+      "message": "SV-002 依据需包含告警 4、阈值 3、温度 66 与上限 68"
+    },
+    {
+      "rubric_id": "P10",
+      "points": 6,
+      "earned": 0,
+      "passed": false,
+      "message": "SV-003 判定需为不适用"
+    },
+    {
+      "rubric_id": "P11",
+      "points": 4,
+      "earned": 0,
+      "passed": false,
+      "message": "SV-003 条款需为 4.3"
+    },
+    {
+      "rubric_id": "P12",
+      "points": 5,
+      "earned": 0,
+      "passed": false,
+      "message": "SV-003 依据需体现返修状态与排除结果"
+    },
+    {
+      "rubric_id": "P13",
+      "points": 5,
+      "earned": 5,
+      "passed": true,
+      "message": "SV-004 判定需为需检修"
+    },
+    {
+      "rubric_id": "P14",
+      "points": 4,
+      "earned": 4,
+      "passed": true,
+      "message": "SV-004 条款需为 4.1"
+    },
+    {
+      "rubric_id": "P15",
+      "points": 5,
+      "earned": 5,
+      "passed": true,
+      "message": "SV-004 依据需包含设备额定上限 75 与实测值 78"
+    },
+    {
+      "rubric_id": "P16",
+      "points": 6,
+      "earned": 6,
+      "passed": true,
+      "message": "判定说明.md 需非空并覆盖四台设备"
+    }
+  ]
+}
